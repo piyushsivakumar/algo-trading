@@ -1,0 +1,24 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secret*
+*token*
+
+# Personal account data written by the paper-trading bot
+trade_log.csv
+
+# Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Generated output
+results.png
+
+# macOS
+.DS_Store
